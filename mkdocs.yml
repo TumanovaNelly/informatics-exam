@@ -1,0 +1,13 @@
+site_name: ЕГЭ по информатике
+
+markdown_extensions:
+  - admonition
+
+theme:
+  name: material
+  language: ru
+
+nav:
+  - Главная: index.md
+  - Информация:
+      - 4. Кодирование и декодирование данных: information/04-encoding_n_decoding.md
