@@ -16,9 +16,9 @@ theme:
 nav:
   - Главная: index.md
   - Это база:
-      - Системы счисления: base/number_systems.md
+      - Системы счисления: pages/base/number_systems.md
   - Информация:
-      - Задание 4 – Кодирование и декодирование данных: information/04-encoding_n_decoding.md
-      - Задание 7 – Объем закодированной информации: information/07-information_volume.md
+      - Задание 4 – Кодирование и декодирование данных: pages/information/04-encoding_n_decoding.md
+      - Задание 7 – Объем закодированной информации: pages/information/07-information_volume.md
   - Программирование:
-      - Работа со строками в Python: programming/work_with_str.md
+      - Работа со строками в Python: pages/programming/work_with_str.md

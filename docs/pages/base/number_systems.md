@@ -53,7 +53,7 @@ $a_na_{n-1}\dots a_2a_1a_0 = a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q
 3. Пусть $N \operatorname{div} q = N_1$. Тогда $N_1 = (a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0) \operatorname{div} q$ $= a_n q^{n - 1} + a_{n-1} q^{n-2} + \dots + a_2 q^1 + a_1$. Пришли к равенству, идентичному равентсву из пункта 2.
 
 !!! note "Пример"
-    Переведем 5 в двочную с.с. <br>
+    Переведем $5$ в двочную с.с. <br>
     $5 \operatorname{mod} 2 = 1$ → последняя цифра $a_0 = 1$ <br>
     $5 \operatorname{div} 2 = 2$<br>
     $2 \operatorname{mod} 2 = 0$ → $a_1 = 0$ <br>
