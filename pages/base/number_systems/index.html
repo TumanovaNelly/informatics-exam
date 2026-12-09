@@ -711,8 +711,8 @@
 <p>Значение цифры в таких системах зависит от ее места (разряда) в числе. </p>
 <div class="admonition note">
 <p class="admonition-title">Примеры</p>
-<p>Привычная всем десятичная система – способ записи чисел при помощи символов <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code>, <code>7</code>, <code>8</code>, <code>9</code>. <em>1 в разряде десятков обозначает 10, а в разряде сотен – 100</em>. <br>
-Двоичная – способ записи чисел при помощи символов <code>0</code> и <code>1</code>. <br>
+<p>Привычная всем десятичная система – способ записи чисел при помощи символов <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code>, <code>7</code>, <code>8</code>, <code>9</code>. <em>Значение цифры зависит от позиции в числе: 2 в разряде десятков обозначает двадцать, а в разряде сотен – двести.</em> <br/>
+Двоичная – способ записи чисел при помощи символов <code>0</code> и <code>1</code>. <br/>
 Шестнадцатеричная – способ записи чисел при помощи символов <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code>, <code>7</code>, <code>8</code>, <code>9</code>, <code>A</code>, <code>B</code>, <code>C</code>, <code>D</code>, <code>E</code>, <code>F</code>.</p>
 </div>
 <p><strong>Основание</strong> позиционной системы показывает:</p>
@@ -733,17 +733,17 @@
 <p>Система счисления времени: 60 секунд в минуте, 60 минут в часе, 24 часа в сутках</p>
 </div>
 <h2 id="_6">Позиционные с.с.</h2>
-<p>Запись числа <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span> в системе счисления с основанием <span class="arithmatex">\(q\)</span> означает: <br> <span class="arithmatex">\(a_0\)</span> раз по <span class="arithmatex">\(1 = q^0\)</span>, <br> <span class="arithmatex">\(a_1\)</span> раз по <span class="arithmatex">\(q = q^1\)</span>, <br> <span class="arithmatex">\(a_2\)</span> раз по <span class="arithmatex">\(q^2\)</span> <br> ... <br> <span class="arithmatex">\(a_n\)</span> раз по <span class="arithmatex">\(q = q^n\)</span>. <br> То есть 
+<p>Запись числа <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span> в системе счисления с основанием <span class="arithmatex">\(q\)</span> означает: <br/> <span class="arithmatex">\(a_0\)</span> раз по <span class="arithmatex">\(1 = q^0\)</span>, <br/> <span class="arithmatex">\(a_1\)</span> раз по <span class="arithmatex">\(q = q^1\)</span>, <br/> <span class="arithmatex">\(a_2\)</span> раз по <span class="arithmatex">\(q^2\)</span> <br/> ... <br/> <span class="arithmatex">\(a_n\)</span> раз по <span class="arithmatex">\(q = q^n\)</span>. <br/> То есть 
 <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0 = a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0.\)</span></p>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>Число 123 в десятичной с.с. означает 3 раза по единице, 2 раза по 10, 1 раз по 100. То есть <span class="arithmatex">\(123 = 1 \cdot 10^2 + 2 \cdot 10^1 + 1 \cdot 10^0\)</span><br>
+<p>Число 123 в десятичной с.с. означает 3 раза по единице, 2 раза по 10, 1 раз по 100. То есть <span class="arithmatex">\(123 = 1 \cdot 10^2 + 2 \cdot 10^1 + 1 \cdot 10^0\)</span><br/>
 Число 101 в двоичной с.с. означает 1 раз по единице, 0 раз по 2, 1 раз по 4. То есть <span class="arithmatex">\(101 = 1 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0\)</span> </p>
 </div>
 <p>Чтобы обозначить количество числом в системе счисления с основанием <span class="arithmatex">\(q\)</span>, нужно представить его как сумму <span class="arithmatex">\(a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0\)</span>, где <span class="arithmatex">\(a_i \in \{0, 1, \dots q - 1\}\)</span>, тогда его можно будет записать как <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span>.</p>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>🤡🤡🤡🤡🤡🤡🤡🤡 можно представить, как 2 по 3🤡 + 2 по 1🤡 = <span class="arithmatex">\(2 \cdot 3^1 + 2 \cdot 3^0\)</span>, что записывается в троичной с.с. как 22. <br>
+<p>🤡🤡🤡🤡🤡🤡🤡🤡 можно представить, как 2 по 3🤡 + 2 по 1🤡 = <span class="arithmatex">\(2 \cdot 3^1 + 2 \cdot 3^0\)</span>, что записывается в троичной с.с. как 22. <br/>
 123 можно представить как <span class="arithmatex">\(1 \cdot 64 + 1 \cdot 32 + 1 \cdot 16 + 1 \cdot 8 + 0 \cdot 4 + 1 \cdot 2 + 1\)</span>, что записывается в двоичной с.с. как <span class="arithmatex">\(1111011\)</span>.</p>
 </div>
 <p>Чтобы быстро искать такое разбиение числа используют следующий метод:</p>
@@ -754,11 +754,11 @@
 </ol>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>Переведем <span class="arithmatex">\(5\)</span> в двочную с.с. <br>
-<span class="arithmatex">\(5 \operatorname{mod} 2 = 1\)</span> → последняя цифра <span class="arithmatex">\(a_0 = 1\)</span> <br>
-<span class="arithmatex">\(5 \operatorname{div} 2 = 2\)</span><br>
-<span class="arithmatex">\(2 \operatorname{mod} 2 = 0\)</span> → <span class="arithmatex">\(a_1 = 0\)</span> <br>
-<span class="arithmatex">\(2 \operatorname{div} 2 = 1\)</span> <br>
+<p>Переведем <span class="arithmatex">\(5\)</span> в двочную с.с. <br/>
+<span class="arithmatex">\(5 \operatorname{mod} 2 = 1\)</span> → последняя цифра <span class="arithmatex">\(a_0 = 1\)</span> <br/>
+<span class="arithmatex">\(5 \operatorname{div} 2 = 2\)</span><br/>
+<span class="arithmatex">\(2 \operatorname{mod} 2 = 0\)</span> → <span class="arithmatex">\(a_1 = 0\)</span> <br/>
+<span class="arithmatex">\(2 \operatorname{div} 2 = 1\)</span> <br/>
 Число меньше основания с.с., останавливаемся. <span class="arithmatex">\(a_2 = 1\)</span>. В итоге <span class="arithmatex">\(5 = 101\)</span>.</p>
 </div>
 
