@@ -239,7 +239,7 @@
   <span class="md-ellipsis">
     
   
-    Это база
+    Общая теория
   
 
     
@@ -255,11 +255,67 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Это база
+    Общая теория
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Память компьютера
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/encoding_n_decoding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Кодирование и декодирование информации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -321,7 +377,7 @@
   <span class="md-ellipsis">
     
   
-    Информация
+    Разбор заданий ЕГЭ
   
 
     
@@ -337,7 +393,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Информация
+    Разбор заданий ЕГЭ
   
 
           </label>
@@ -548,7 +604,73 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Выравнивание и дополнение
+        Инфо о строке
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Конкатенация строк
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Форматирование
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поиск в строке
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Замена и удаление
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнение
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Разделение
       
     </span>
   </a>
@@ -629,7 +751,73 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Выравнивание и дополнение
+        Инфо о строке
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Конкатенация строк
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Форматирование
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поиск в строке
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Замена и удаление
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнение
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Разделение
       
     </span>
   </a>
@@ -669,10 +857,66 @@
 </ul>
 <p>Строка лежит в памяти как непрерывный массив чисел (кодов символов). Этот массив <strong>нельзя изменить после создания</strong> – строка неизменяема.</p>
 <h2 id="_2">Методы строк</h2>
-<h3 id="_3">Выравнивание и дополнение</h3>
-<pre><code class="language-python">&quot;hi&quot;.center(10, &quot;*&quot;)    # &quot;....hi....&quot;
+<h3 id="_3">Инфо о строке</h3>
+<p>Функция <code>len(str)</code> (length) возвращает количество символов в строке <code>str</code> (длину строки). </p>
+<pre><code class="language-python">len(&quot;hello&quot;)      # 5
+len(&quot;&quot;)           # 0
+len(&quot;Привет&quot;)     # 6
+len(&quot;🤡&quot;)         # 1
+</code></pre>
+<h3 id="_4">Конкатенация строк</h3>
+<p>Оператор <code>+</code> возвращает новую строку, являющуюся соединением двух строк. </p>
+<p>Оператор <code>*</code> возвращает новую строку, состоящую из <code>n</code> повторений исходной строки. </p>
+<p>Метод <code>str.join(iterable)</code> возвращает новую строку, склеивая элементы итерируемого объекта <code>iterable</code> (например, <code>list</code> или <code>tuple</code>) через разделитель <code>str</code>. Элементы <code>iterable</code> должны быть строками.</p>
+<pre><code class="language-python">&quot;Hello, &quot; + &quot;world!&quot;          # &quot;Hello, world!&quot;
+&quot;he&quot; * 3                      # &quot;hehehe&quot;
+&quot;he&quot; * 0                      # &quot;&quot;
+&quot;, &quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;])    # &quot;a, b, c&quot;
+&quot;&quot;.join([&quot;a&quot;, &quot;b&quot;, &quot;c&quot;])      # &quot;abc&quot;
+</code></pre>
+<h3 id="_5">Форматирование</h3>
+<p><code>f-строки</code> (f-format) – быстрый и наглядный способ подставлять значения переменных и любых выражений внутрь строки. </p>
+<pre><code class="language-python">name = &quot;Admin&quot;
+year = 2026
+
+print(f&quot;Welcome, {name}! It's {year} now.&quot;)
+# Welcome, Admin! It's 2026 now.
+
+print(f&quot;In a month it will be {year + 1}.&quot;)
+# In a month it will be 2027.
+</code></pre>
+<h3 id="_6">Поиск в строке</h3>
+<p>Оператор <code>in</code> возвращает <code>True</code>, если подстрока встречается в строке, и <code>False</code> иначе. </p>
+<p>Метод <code>str.find(substr, start=None, end=None)</code> возвращает индекс первого вхождения подстроки <code>substr</code> в строку <code>str</code>, метод <code>str.rfind(substr, start=None, end=None)</code> – индекс последнего вхождения. Если подстрока не найдена, методы вернут <code>-1</code>. Если <code>start is not None</code>, поиск начинается с индекса <code>start</code>, иначе – с начала строки. Аналогично, если <code>end is not None</code>, поиск идет до индекса <code>end</code> (не включительно), иначе – до конца строки.</p>
+<p>Метод <code>str.count(substr)</code> возвращает количество непересекающихся вхождений подстроки <code>substr</code> в строку <code>str</code>.</p>
+<pre><code class="language-python">&quot;hello&quot; in &quot;hello world&quot;      # True
+&quot;hehehe&quot;.find(&quot;h&quot;)            # 0
+&quot;hehehe&quot;.rfind(&quot;h&quot;)           # 4
+&quot;hehehe&quot;.find(&quot;z&quot;)            # -1
+&quot;hehehe&quot;.count(&quot;he&quot;)          # 3
+</code></pre>
+<h3 id="_7">Замена и удаление</h3>
+<p>Метод <code>str.replace(old, new, count=-1)</code> возвращает новую строку, в которой все вхождения подстроки <code>old</code> в строку <code>str</code> заменены на <code>new</code>. Если <code>count != -1</code>, заменяются только первые <code>count</code> вхождений.</p>
+<p>Метод <code>str.strip(chars=None)</code> возвращает новую строку с удаленными символами <code>chars</code> с обоих концов. Метод <code>str.lstrip(chars=None)</code> удаляет символы только слева, <code>str.rstrip(chars=None)</code> – только справа. Если <code>chars is None</code> удаляются пробельные символы (<code></code>, <code>\t</code>, ...) и символы переноса строк (<code>\n</code>, <code>\r</code>,...). Если <code>chars is not None</code>, удаляются все символы из этого набора.</p>
+<pre><code class="language-python">&quot;hehehe&quot;.replace(&quot;he&quot;, &quot;HE&quot;)       # &quot;HEHEHE&quot;
+&quot;hehehe&quot;.replace(&quot;he&quot;, &quot;HE&quot;, 1)    # &quot;HEhehe&quot;
+&quot; \n\r he he he \t\n &quot;.strip()     # &quot;he he he&quot;
+&quot;xxyhehehexyyyx&quot;.strip(&quot;xy&quot;)       # &quot;hehehe&quot;
+</code></pre>
+<h3 id="_8">Дополнение</h3>
+<p>Методы <code>str.center(width, fillchar=' ')</code>, <code>str.ljust(width, fillchar=' ')</code> (left justify) и <code>str.rjust(width, fillchar=' ')</code> (right justify) возвращают новую строку длиной <code>width</code>, дополняя исходную строку <code>str</code> символом <code>fillchar</code> до нужной ширины.</p>
+<p><em>Если <code>width</code> меньше или равна длине строки <code>str</code> возвращается исходная строка без обрезки и без добавления символов.</em></p>
+<pre><code class="language-python">&quot;hi&quot;.center(10, &quot;.&quot;)    # &quot;....hi....&quot;
 &quot;hi&quot;.ljust(10, &quot;.&quot;)     # &quot;hi........&quot;
 &quot;hi&quot;.rjust(10, &quot;.&quot;)     # &quot;........hi&quot;
+</code></pre>
+<h3 id="_9">Разделение</h3>
+<p>Метод <code>str.split(sep=None, maxsplit=-1)</code> возвращает список (<code>list</code>) подстрок, полученный разбиением строки по разделителю <code>sep</code>. Если <code>sep is None</code>, строка разбивается по пробельным символам (<code></code>, <code>\t</code>,...) и символам переноса строки (<code>\n</code>, <code>\r</code>,...), а пустые элементы отбрасываются. Параметр <code>maxsplit</code>, если <code>!= -1</code> ограничивает число разбиений. </p>
+<p>Метод <code>str.splitlines()</code> возвращает список строк, полученный разбиением по символам перевода строки (<code>\n</code>, <code>\r\n</code>, <code>\r</code> и др.).</p>
+<pre><code class="language-python">&quot;a, b, \t, c, &quot;.split(&quot;, &quot;)                     # [&quot;a&quot;, &quot;b&quot;, &quot;\t&quot;, &quot;c&quot;, &quot;&quot;]
+&quot;a \n\r b \t   c&quot;.split()                       # [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]
+&quot;a, b, c&quot;.split(&quot;, &quot;, 1)                        # [&quot;a&quot;, &quot;b, c&quot;]
+&quot;first line\r\n\n\t third line&quot;.splitlines()    # [&quot;first line&quot;, &quot;&quot;, &quot;\t third line&quot;]
 </code></pre>
 
 

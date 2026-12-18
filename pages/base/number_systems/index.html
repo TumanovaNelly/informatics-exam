@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../../..">
+        <link rel="prev" href="../encoding_n_decoding/">
       
       
         <link rel="next" href="../../information/04-encoding_n_decoding/">
@@ -243,7 +243,7 @@
   <span class="md-ellipsis">
     
   
-    Это база
+    Общая теория
   
 
     
@@ -259,11 +259,67 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Это база
+    Общая теория
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Память компьютера
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../encoding_n_decoding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Кодирование и декодирование информации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -385,7 +441,7 @@
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Позиционные с.с.
+        Устройство позиционных систем
       
     </span>
   </a>
@@ -433,7 +489,7 @@
   <span class="md-ellipsis">
     
   
-    Информация
+    Разбор заданий ЕГЭ
   
 
     
@@ -449,7 +505,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Информация
+    Разбор заданий ЕГЭ
   
 
           </label>
@@ -680,7 +736,7 @@
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Позиционные с.с.
+        Устройство позиционных систем
       
     </span>
   </a>
@@ -730,27 +786,28 @@
 <p>В разных разрядах используется разное основание.</p>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>Система счисления времени: 60 секунд в минуте, 60 минут в часе, 24 часа в сутках</p>
+<p>Система счисления времени: 60 секунд в минуте, 60 минут в часе, 24 часа в сутках.</p>
 </div>
-<h2 id="_6">Позиционные с.с.</h2>
+<h2 id="_6">Устройство позиционных систем</h2>
 <p>Запись числа <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span> в системе счисления с основанием <span class="arithmatex">\(q\)</span> означает: <br/> <span class="arithmatex">\(a_0\)</span> раз по <span class="arithmatex">\(1 = q^0\)</span>, <br/> <span class="arithmatex">\(a_1\)</span> раз по <span class="arithmatex">\(q = q^1\)</span>, <br/> <span class="arithmatex">\(a_2\)</span> раз по <span class="arithmatex">\(q^2\)</span> <br/> ... <br/> <span class="arithmatex">\(a_n\)</span> раз по <span class="arithmatex">\(q = q^n\)</span>. <br/> То есть 
 <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0 = a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0.\)</span></p>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>Число 123 в десятичной с.с. означает 3 раза по единице, 2 раза по 10, 1 раз по 100. То есть <span class="arithmatex">\(123 = 1 \cdot 10^2 + 2 \cdot 10^1 + 1 \cdot 10^0\)</span><br/>
-Число 101 в двоичной с.с. означает 1 раз по единице, 0 раз по 2, 1 раз по 4. То есть <span class="arithmatex">\(101 = 1 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0\)</span> </p>
+<p>Число <span class="arithmatex">\(123\)</span> в десятичной с.с. означает 3 раза по единице, 2 раза по 10, 1 раз по 100. То есть <span class="arithmatex">\(123 = 1 \cdot 10^2 + 2 \cdot 10^1 + 1 \cdot 10^0\)</span><br/>
+Число <span class="arithmatex">\(1111011\)</span> в двоичной с.с. означает <span class="arithmatex">\(1 \cdot 64 + 1 \cdot 32 + 1 \cdot 16 + 1 \cdot 8 + 0 \cdot 4 + 1 \cdot 2 + 1\)</span><br/>
+22🤡 в троичной с.с. означает 2 раза по 1🤡, 2 раза по 3🤡 = <span class="arithmatex">\(2 \cdot 3^1 + 2 \cdot 3^0\)</span>, то есть 🤡🤡🤡 🤡🤡🤡 🤡 🤡</p>
 </div>
 <p>Чтобы обозначить количество числом в системе счисления с основанием <span class="arithmatex">\(q\)</span>, нужно представить его как сумму <span class="arithmatex">\(a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0\)</span>, где <span class="arithmatex">\(a_i \in \{0, 1, \dots q - 1\}\)</span>, тогда его можно будет записать как <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span>.</p>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
-<p>🤡🤡🤡🤡🤡🤡🤡🤡 можно представить, как 2 по 3🤡 + 2 по 1🤡 = <span class="arithmatex">\(2 \cdot 3^1 + 2 \cdot 3^0\)</span>, что записывается в троичной с.с. как 22. <br/>
-123 можно представить как <span class="arithmatex">\(1 \cdot 64 + 1 \cdot 32 + 1 \cdot 16 + 1 \cdot 8 + 0 \cdot 4 + 1 \cdot 2 + 1\)</span>, что записывается в двоичной с.с. как <span class="arithmatex">\(1111011\)</span>.</p>
+<p><span class="arithmatex">\(123\)</span> можно представить как <span class="arithmatex">\(1 \cdot 64 + 1 \cdot 32 + 1 \cdot 16 + 1 \cdot 8 + 0 \cdot 4 + 1 \cdot 2 + 1\)</span>, что записывается в двоичной с.с. как <span class="arithmatex">\(1111011\)</span>.<br/>
+🤡🤡🤡🤡🤡🤡🤡🤡 можно представить, как 2 по 3🤡 + 2 по 1🤡 = <span class="arithmatex">\(2 \cdot 3^1 + 2 \cdot 3^0\)</span>, что записывается в троичной с.с. как 22🤡.</p>
 </div>
 <p>Чтобы быстро искать такое разбиение числа используют следующий метод:</p>
 <ol>
 <li>Пусть N представляется как <span class="arithmatex">\(a_na_{n-1}\dots a_2a_1a_0\)</span> в системе счисления с основанием <span class="arithmatex">\(q\)</span>, то есть <span class="arithmatex">\(N = a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0\)</span>. Надо найти <span class="arithmatex">\(a_i\)</span>. </li>
 <li>Если <span class="arithmatex">\(N \operatorname{mod} q = n_0\)</span>, то <span class="arithmatex">\((a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0) \operatorname{mod} q\)</span> <span class="arithmatex">\(= a_0 = n_0\)</span>. Нашли <span class="arithmatex">\(a_0\)</span>.</li>
-<li>Пусть <span class="arithmatex">\(N \operatorname{div} q = N_1\)</span>. Тогда <span class="arithmatex">\(N_1 = (a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0) \operatorname{div} q\)</span> <span class="arithmatex">\(= a_n q^{n - 1} + a_{n-1} q^{n-2} + \dots + a_2 q^1 + a_1\)</span>. Пришли к равенству, идентичному равентсву из пункта 2.</li>
+<li>Пусть <span class="arithmatex">\(N \operatorname{div} q = N_1\)</span>. Тогда <span class="arithmatex">\(N_1 = (a_n q^n + a_{n-1} q^{n-1} + \dots + a_2 q^2 + a_1 q + a_0) \operatorname{div} q\)</span> <span class="arithmatex">\(= a_n q^{n - 1} + a_{n-1} q^{n-2} + \dots + a_2 q^1 + a_1\)</span>. Пришли к равенству, идентичному равенству из пункта 2.</li>
 </ol>
 <div class="admonition note">
 <p class="admonition-title">Пример</p>
