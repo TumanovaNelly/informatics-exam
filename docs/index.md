@@ -6,7 +6,7 @@
 
 [Репозиторий с решенными задачами](https://github.com/TumanovaNelly/informatics-practice/)
 
-[Решу ЕГЭ](https://inf-ege.sdamgia.ru/)
+[Решу ЕГЭ](https://inf-ege.sdamgia.ru/) 😓
 
 [Сайт Константина Полякова](https://kpolyakov.spb.ru/school/ege/generate.htm)
 

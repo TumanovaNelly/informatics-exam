@@ -15,9 +15,11 @@ theme:
 
 nav:
   - Главная: index.md
-  - Это база:
+  - Общая теория:
+      - Память компьютера: pages/base/memory.md
+      - Кодирование и декодирование информации: pages/base/encoding_n_decoding.md
       - Системы счисления: pages/base/number_systems.md
-  - Информация:
+  - Разбор заданий ЕГЭ:
       - Задание 4 – Кодирование и декодирование данных: pages/information/04-encoding_n_decoding.md
       - Задание 7 – Объем закодированной информации: pages/information/07-information_volume.md
   - Программирование:
