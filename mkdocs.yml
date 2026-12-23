@@ -22,5 +22,5 @@ nav:
   - Разбор заданий ЕГЭ:
       - Задание 4 – Кодирование и декодирование данных: pages/information/04-encoding_n_decoding.md
       - Задание 7 – Объем закодированной информации: pages/information/07-information_volume.md
-  - Программирование:
-      - Работа со строками в Python: pages/programming/work_with_str.md
+  - Программирование в Python:
+      - Работа со строками: pages/programming/string.md
